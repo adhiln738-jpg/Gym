@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FitCore is a premium luxury-sport fitness club offering elite personal training, high-intensity strength conditioning, custom nutrition guides, and state-of-the-art facilities. Unleash your potential today.">
+    <meta name="keywords" content="premium gym, elite fitness, personal training, strength training, HIIT classes, luxury gym, bodybuilding, crossfit">
+    <meta name="author" content="FitCore Gym">
+    
+    <title>FITCORE | Premium Gym & Elite Fitness Club</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons (FontAwesome for professional sports symbols) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ==========================================================
+       1. STICKY NAVBAR (GLASSMORPHISM NAV)
+       ========================================================== -->
+    <header class="header-nav" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo" id="brand-logo" aria-label="FitCore Home">
+                <i class="fas fa-dumbbell"></i> FIT<span class="text-accent">CORE</span>
+            </a>
+            
+            <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+                <a href="#hero" class="nav-item active">Home</a>
+                <a href="#programs" class="nav-item">Programs</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#schedule" class="nav-item">Schedule</a>
+                <a href="#experience" class="nav-item">Trainers</a>
+                <a href="#pricing" class="nav-item">Pricing</a>
+                <a href="#testimonials" class="nav-item">Reviews</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#pricing" class="btn btn-primary btn-sm" id="nav-cta-btn">Join Now</a>
+            </div>
+            
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================================
+           2. HERO SECTION (IMPACTFUL STATEMENTS)
+           ========================================================== -->
+        <section class="hero" id="hero" aria-label="Introduction">
+            <div class="hero-bg"></div>
+            <div class="container">
+                <div class="hero-content reveal revealed">
+                    <div class="hero-tagline">
+                        <i class="fas fa-fire-alt text-accent"></i> Intensity Defines Results
+                    </div>
+                    <h1 class="hero-title">
+                        Unleash Your <br><span class="text-accent">Potential</span>
+                    </h1>
+                    <p class="hero-desc">
+                        Join an elite community where limits are shattered, goals are conquered, and strength is forged. Real coaches, bespoke training, and premium athletic recovery.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#pricing" class="btn btn-primary" id="hero-get-started">Get Started <i class="fas fa-arrow-right"></i></a>
+                        <a href="#programs" class="btn btn-secondary" id="hero-explore-more">Explore Programs</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+           3. PROGRAMS SECTION (GRID OVERLAYS)
+           ========================================================== -->
+        <section class="section-padding" id="programs" aria-labelledby="programs-title">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="section-subtitle">Our Programs</span>
+                    <h2 class="section-title" id="programs-title">Crush Your Fitness Targets</h2>
+                    <p class="section-desc">
+                        Bespoke training classes engineered to optimize muscle synthesis, accelerate metabolic burn, and establish permanent athletic foundation.
+                    </p>
+                </div>
+                
+                <div class="programs-grid reveal">
+                    <!-- Card 1: Personal Training -->
+                    <article class="program-card" aria-label="Personal Training">
+                        <div class="program-visual visual-personal"></div>
+                        <div class="program-icon"><i class="fas fa-user-friends"></i></div>
+                        <h3 class="program-card-title">Personal Training</h3>
+                        <p class="program-card-desc">One-on-one elite guidance tailored completely to your genetic markers, metabolic speed, and long-term physique goals.</p>
+                        <div class="program-card-arrow">Learn More <i class="fas fa-chevron-right"></i></div>
+                    </article>
+
+                    <!-- Card 2: Strength Training -->
+                    <article class="program-card" aria-label="Strength Training">
+                        <div class="program-visual visual-strength"></div>
+                        <div class="program-icon"><i class="fas fa-weight-hanging"></i></div>
+                        <h3 class="program-card-title">Strength Training</h3>
+                        <p class="program-card-desc">Master optimal compound lift mechanics, build raw power capacity, and trigger permanent muscular hypertrophy.</p>
+                        <div class="program-card-arrow">Learn More <i class="fas fa-chevron-right"></i></div>
+                    </article>
+
+                    <!-- Card 3: HIIT Classes -->
+                    <article class="program-card" aria-label="HIIT Classes">
+                        <div class="program-visual visual-hiit"></div>
+                        <div class="program-icon"><i class="fas fa-stopwatch"></i></div>
+                        <h3 class="program-card-title">HIIT Classes</h3>
+                        <p class="program-card-desc">Explosive anaerobic and cardiovascular conditioning designed to peak heart rates and maximize fat oxidation post-workout.</p>
+                        <div class="program-card-arrow">Learn More <i class="fas fa-chevron-right"></i></div>
+                    </article>
+
+                    <!-- Card 4: Fitness Training -->
+                    <article class="program-card" aria-label="Fitness Training">
+                        <div class="program-visual visual-fitness"></div>
+                        <div class="program-icon"><i class="fas fa-heartbeat"></i></div>
+                        <h3 class="program-card-title">Fitness Training</h3>
+                        <p class="program-card-desc">Full-body athletic longevity, core stability, functional range of motion, and premium athletic stamina conditioning.</p>
+                        <div class="program-card-arrow">Learn More <i class="fas fa-chevron-right"></i></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+           4. ABOUT / TRANSFORMATION SECTION (SPLIT LAYOUT)
+           ========================================================== -->
+        <section class="section-padding" id="about" style="background-color: #090909;" aria-labelledby="about-title">
+            <div class="container">
+                <div class="about-split">
+                    <div class="about-image-wrapper reveal">
+                        <img src="images/about_shape.png" alt="Athletic female focusing in modern dark gym" class="about-img">
+                        <div class="about-tag">
+                            <div class="about-tag-num">10+</div>
+                            <div class="about-tag-lbl">Years Forging Elite Results</div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text reveal">
+                        <span class="section-subtitle">Give Shape To Your Body</span>
+                        <h2 class="section-title" id="about-title">We Deliver Permanent Physical Transitions</h2>
+                        <p class="section-desc" style="margin-left: 0; margin-bottom: 24px; text-align: left;">
+                            At FitCore, we eliminate arbitrary workouts. Our science-driven programs combine elite biomechanics coaching, precise nutrition protocols, and state-of-the-art diagnostic tracking to guarantee physical success.
+                        </p>
+                        
+                        <div class="about-bullet-grid">
+                            <div class="about-bullet">
+                                <i class="fas fa-check-circle about-bullet-icon"></i>
+                                <div>
+                                    <h4 class="about-bullet-title">Elite Pedigree Trainers</h4>
+                                    <p class="about-bullet-text">Certified biomechanics specialists committed strictly to safety and targets.</p>
+                                </div>
+                            </div>
+                            <div class="about-bullet">
+                                <i class="fas fa-check-circle about-bullet-icon"></i>
+                                <div>
+                                    <h4 class="about-bullet-title">Premium Custom gear</h4>
+                                    <p class="about-bullet-text">Custom-engineered plate machines and Olympic platform setups.</p>
+                                </div>
+                            </div>
+                            <div class="about-bullet">
+                                <i class="fas fa-check-circle about-bullet-icon"></i>
+                                <div>
+                                    <h4 class="about-bullet-title">Performance Diagnostics</h4>
+                                    <p class="about-bullet-text">Receive real-time biosensor feedback and muscular balance assessments.</p>
+                                </div>
+                            </div>
+                            <div class="about-bullet">
+                                <i class="fas fa-check-circle about-bullet-icon"></i>
+                                <div>
+                                    <h4 class="about-bullet-title">Flexible VIP Hours</h4>
+                                    <p class="about-bullet-text">Open 24/7 with VIP secure biometric scan access for all members.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="#programs" class="btn btn-primary" id="about-explore-btn">Explore Our Methods</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+           5. SCHEDULE SECTION (DYNAMIC timetable tabs)
+           ========================================================== -->
+        <section class="section-padding" id="schedule" aria-labelledby="schedule-title">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="section-subtitle">Training Schedule</span>
+                    <h2 class="section-title" id="schedule-title">Plan Your Weekly Success</h2>
+                    <p class="section-desc">
+                        Select a category below to filter our high-performance sessions and synchronize your week.
+                    </p>
+                </div>
+                
+                <div class="schedule-nav reveal" role="tablist" aria-label="Timetable Categories">
+                    <button class="schedule-tab active" data-category="classes" role="tab" aria-selected="true" id="tab-classes">Classes</button>
+                    <button class="schedule-tab" data-category="cardio" role="tab" aria-selected="false" id="tab-cardio">Cardio</button>
+                    <button class="schedule-tab" data-category="hiit" role="tab" aria-selected="false" id="tab-hiit">HIIT</button>
+                    <button class="schedule-tab" data-category="bodybuilding" role="tab" aria-selected="false" id="tab-bodybuilding">Bodybuilding</button>
+                    <button class="schedule-tab" data-category="crossfit" role="tab" aria-selected="false" id="tab-crossfit">Crossfit</button>
+                </div>
+                
+                <div class="schedule-table-wrapper reveal">
+                    <table class="schedule-table" id="schedule-table" aria-label="Gym Class Timetable">
+                        <thead>
+                            <tr>
+                                <th scope="col">Day</th>
+                                <th scope="col">Sessions & Details</th>
+                            </tr>
+                        </thead>
+                        <tbody id="schedule-table-body" class="schedule-table-body">
+                            <!-- Dynamic render via JS in app.js -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+           6. TRAINERS / EXPERIENCE (STATS PROGRESS BARS)
+           ========================================================== -->
+        <section class="section-padding" id="experience" style="background-color: #090909;" aria-labelledby="experience-title">
+            <div class="container">
+                <div class="experience-split">
+                    <div class="exp-image-wrapper reveal">
+                        <div class="exp-visual-fallback"></div>
+                        <img src="images/about_shape.png" alt="Head Trainer Marcus Rivera" class="exp-img">
+                        <div class="exp-trainer-info">
+                            <h4>Marcus Rivera</h4>
+                            <p>Head Strength Coach</p>
+                        </div>
+                    </div>
+                    
+                    <div class="reveal">
+                        <span class="section-subtitle">Coach Expertise</span>
+                        <h2 class="section-title" id="experience-title">Get Stronger and Fitter with Our Experienced Trainers</h2>
+                        <p class="section-desc" style="margin-left: 0; text-align: left; margin-bottom: 30px;">
+                            We don't believe in generic cheerleading. Our trainers hold degrees in exercise science, kinesiology, and competitive coaching credentials, ensuring every rep you execute maximizes efficiency and physiological adaptations.
+                        </p>
+                        
+                        <div class="progress-container">
+                            <!-- Progress Bar 1 -->
+                            <div class="progress-item">
+                                <div class="progress-labels">
+                                    <span>Strength Conditioning</span>
+                                    <span>92%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill" data-progress="92" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Progress Bar 2 -->
+                            <div class="progress-item">
+                                <div class="progress-labels">
+                                    <span>Cardio & Metabolic Fitness</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill" data-progress="85" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Progress Bar 3 -->
+                            <div class="progress-item">
+                                <div class="progress-labels">
+                                    <span>Bodybuilding & Hypertrophy</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="progress-bar-bg">
+                                    <div class="progress-fill" data-progress="88" style="width: 0%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+           7. PRICING SECTION (TIER GRID)
+           ========================================================== -->
+        <section class="section-padding" id="pricing" aria-labelledby="pricing-title">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="section-subtitle">Membership Plans</span>
+                    <h2 class="section-title" id="pricing-title">Choose Your Goal From Our Packages</h2>
+                    <p class="section-desc">
+                        Premium memberships engineered around your lifestyle. No contracts, absolute flexibility.
+                    </p>
+                </div>
+                
+                <div class="pricing-grid reveal">
+                    <!-- Tier 1: Basic -->
+                    <div class="pricing-card" id="plan-basic">
+                        <h3 class="plan-name">Basic Plan</h3>
+                        <div class="plan-price-box">
+                            <span class="plan-currency">$</span>
+                            <span class="plan-price">29</span>
+                            <span class="plan-period">/ month</span>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Standard gym area access</li>
+                            <li><i class="fas fa-check"></i> 1 Free biomechanics consult</li>
+                            <li><i class="fas fa-check"></i> Luxury locker room access</li>
+                            <li><i class="fas fa-check"></i> Free secured parking access</li>
+                            <li class="disabled"><i class="fas fa-times"></i> Unlimited group fitness classes</li>
+                            <li class="disabled"><i class="fas fa-times"></i> One-on-one personal coach</li>
+                        </ul>
+                        <a href="#cta" class="btn btn-secondary">Select Plan</a>
+                    </div>
+
+                    <!-- Tier 2: Regular (Popular) -->
+                    <div class="pricing-card popular" id="plan-regular">
+                        <span class="popular-badge">Most Popular</span>
+                        <h3 class="plan-name">Regular Plan</h3>
+                        <div class="plan-price-box">
+                            <span class="plan-currency">$</span>
+                            <span class="plan-price">49</span>
+                            <span class="plan-period">/ month</span>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> Standard gym area access</li>
+                            <li><i class="fas fa-check"></i> 1 Free biomechanics consult</li>
+                            <li><i class="fas fa-check"></i> Unlimited group fitness classes</li>
+                            <li><i class="fas fa-check"></i> 3 Personal training sessions</li>
+                            <li><i class="fas fa-check"></i> Luxury locker & sauna access</li>
+                            <li><i class="fas fa-check"></i> Customized nutrition outline</li>
+                        </ul>
+                        <a href="#cta" class="btn btn-primary">Select Plan</a>
+                    </div>
+
+                    <!-- Tier 3: Premium -->
+                    <div class="pricing-card" id="plan-premium">
+                        <h3 class="plan-name">Premium Plan</h3>
+                        <div class="plan-price-box">
+                            <span class="plan-currency">$</span>
+                            <span class="plan-price">89</span>
+                            <span class="plan-period">/ month</span>
+                        </div>
+                        <ul class="plan-features">
+                            <li><i class="fas fa-check"></i> 24/7 Unlimited biometric access</li>
+                            <li><i class="fas fa-check"></i> Unlimited personal coaching</li>
+                            <li><i class="fas fa-check"></i> Unlimited premium group classes</li>
+                            <li><i class="fas fa-check"></i> VIP lounge & recovery spa access</li>
+                            <li><i class="fas fa-check"></i> Direct coach text-support 24/7</li>
+                            <li><i class="fas fa-check"></i> Free supplement/shake allowance</li>
+                        </ul>
+                        <a href="#cta" class="btn btn-secondary">Select Plan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+           8. TESTIMONIALS SECTION (SLIDER CAROUSEL)
+           ========================================================== -->
+        <section class="section-padding" id="testimonials" style="background-color: #090909;" aria-labelledby="testimonials-title">
+            <div class="container">
+                <div class="text-center reveal">
+                    <span class="section-subtitle">Testimonials</span>
+                    <h2 class="section-title" id="testimonials-title">Stories of Physical Triumph</h2>
+                    <p class="section-desc">
+                        Explore authentic reports from members who chose to forge a superior physical version of themselves.
+                    </p>
+                </div>
+                
+                <div class="slider-container reveal">
+                    <div class="slider-track" id="slider-track">
+                        <!-- Review 1 -->
+                        <div class="testimonial-slide">
+                            <blockquote class="client-quote">
+                                Joining FitCore completely changed my relationship with training. The coaches designed a meticulous program matching my intense executive travel calendar. In just 3 months, I've scaled up raw deadlift strength by 40% and drastically dropped body fat percentage. Absolutely outstanding experience.
+                            </blockquote>
+                            <div class="client-profile">
+                                <div class="client-img-placeholder">DC</div>
+                                <span class="client-name">David Carter</span>
+                                <span class="client-role">Powerlifter & Executive</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Review 2 -->
+                        <div class="testimonial-slide">
+                            <blockquote class="client-quote">
+                                The HIIT and functional athletic classes here are unparalleled. The energy is intense, the audio system is highly motivating, and the biomechanics support is highly customized. The facility is incredibly pristine, and the orange glowing aesthetics make you ready to perform from the second you walk in!
+                            </blockquote>
+                            <div class="client-profile">
+                                <div class="client-img-placeholder">SM</div>
+                                <span class="client-name">Sarah Mitchell</span>
+                                <span class="client-role">Competitive Runner</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Review 3 -->
+                        <div class="testimonial-slide">
+                            <blockquote class="client-quote">
+                                The VIP Premium package is worth double what they charge. Having a dedicated elite coach design weekly metabolic menus and adjust loading charts dynamically completely unlocked my bodybuilding stagnation. If you are serious about visual results, this is your only club.
+                            </blockquote>
+                            <div class="client-profile">
+                                <div class="client-img-placeholder">JA</div>
+                                <span class="client-name">James Anderson</span>
+                                <span class="client-role">Physique Competitor</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="slider-dots" id="slider-dots">
+                        <!-- Dots rendered dynamically via app.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+           9. CALL TO ACTION SECTION (HIGH-CONVERTING CONVERSIONS)
+           ========================================================== -->
+        <section class="section-padding" id="cta" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-wrapper reveal">
+                    <h2 class="cta-title" id="cta-title">Start Your Fitness Journey Today</h2>
+                    <p class="cta-desc">
+                        Register today and secure 20% off your initial month of training. Experience peak performance, premium coaching, and real outcomes.
+                    </p>
+                    <a href="#pricing" class="btn cta-btn btn-primary" id="cta-action-btn">Get Started Now <i class="fas fa-angle-right"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================================
+       10. FOOTER SECTION & NEWSLETTERS
+       ========================================================== -->
+    <footer class="footer" id="footer" aria-label="Site Footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo-desc">
+                    <div class="footer-logo"><i class="fas fa-dumbbell"></i> FIT<span class="text-accent">CORE</span></div>
+                    <p class="footer-desc">Premium performance athletic clubs dedicated to strength, structural transformation, and biometric fitness results.</p>
+                    <div class="footer-socials">
+                        <a href="https://facebook.com" class="social-icon" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" class="social-icon" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com" class="social-icon" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="https://twitter.com" class="social-icon" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Club Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#programs">Our Programs</a></li>
+                        <li><a href="#about">About Club</a></li>
+                        <li><a href="#schedule">Weekly Schedule</a></li>
+                        <li><a href="#experience">Expert Trainers</a></li>
+                        <li><a href="#pricing">Membership Plans</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Get In Touch</h4>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Performance Way, New York, NY 10001</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+1 (555) 123-4567</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>join@fitcore.com</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Open 24 Hours / 7 Days</span>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-col-title">Newsletter</h4>
+                    <div class="footer-newsletter">
+                        <p class="footer-desc">Subscribe to secure fitness tips, coach articles, and exclusive club events.</p>
+                        <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+                            <input type="email" placeholder="Your Email Address" class="newsletter-input" required id="newsletter-email" aria-label="Newsletter Email">
+                            <button type="submit" class="newsletter-btn" aria-label="Submit Newsletter"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 FITCORE Premium Clubs. All rights reserved.</p>
+                <div class="footer-policies">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Liability Waiver</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScripts -->
+    <script src="app.js"></script>
+</body>
+</html>
